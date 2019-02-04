@@ -23,4 +23,4 @@ sed 's/.\{38\}/& /' CS1A.pdb
 
 The data is noisy, and there are occasional crazy outliers.  What to do about it?
 * Have option to right-click and remove a sphere.  The structure would then be broken there (same as a NAN)
-* Automatically remove spheres > certain distance from their neighbors.   We know the genomic distance between centroids, so we can estimate with good accuracy the maximum possible physical distance.   The distance between base pairs in a double helix is ~ 3.4 Angstroms  (0.34 nanometers).   To in a 30kb window the centroids cannot be more than ~10,000 nm.  
+* Automatically remove spheres > certain distance from their neighbors.   We know the genomic distance between centroids, so we can estimate with good accuracy the maximum possible physical distance.   The distance between base pairs in a double helix is ~ 3.4 Angstroms  (0.34 nanometers).   So in a 30kb window the centroids cannot be more than ~10,000 nm.  
