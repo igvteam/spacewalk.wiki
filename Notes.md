@@ -13,8 +13,10 @@
 ### Online viewer for the Nir et al models (pdb).
 * http://jenalib.leibniz-fli.de/cgi-bin/3d_mapping.pl?CODE=
 
-_Note:  the Nir PDB files are broken,  there is no space between the x&y coordinates.  These are easy to fix by hand.  Data_
-_is in  "data/Nir/Models"._
+_Note: Data is in  "data/Nir/Models".   The Nir PDB model files are broken,  there is no space between the x&y coordinates.  These are easy to fix, find the position which needs a space and use sed.   For example, file CS1A.pdb was fixed as follows
+```
+sed 's/.\{38\}/& /' CS1A.pdb
+```
 
 ### IGV session for IMR-90 CTCF and RAD21 tracks: 
 * http://bit.ly/2t4iDrA
