@@ -31,6 +31,5 @@ While some text-based (`.swt`) files are still in circulation, they are part of 
 ## Learn More
 
 For detailed technical specifications and usage instructions, please refer to:
-- [Legacy Spacewalk Text Format](Legacy-Spacewalk-Text-Format.md)
 - [Spacewalk Binary File Format](Spacewalk-Binary-File-Format.md)
-
+- [Legacy Spacewalk Text Format](Legacy-Spacewalk-Text-Format.md)
