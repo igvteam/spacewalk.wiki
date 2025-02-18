@@ -3,8 +3,7 @@
 ## 1. Overview
 The Spacewalk binary file format (.sw) is an extensible format for the visualization of 3D genomic data with the
 [Spacewalk visualization tool](https://github.com/igvteam/spacewalk?tab=readme-ov-file#readme). The file stores spatial data associated with genomic regions from one or more
-experiments or ensembles. Each experiment has spatial data for multiple traces. Optionally, other attributes/data can be
-stored in the file. Typical datasets include super-resolution chromatin tracing data and genomic simulation data.
+experiments or ensembles. Each experiment has spatial data for multiple traces. Typical datasets include super-resolution chromatin tracing data and genomic simulation data.
 
 The Spacewalk Binary File Format (.sw) is designed to provide:
 
