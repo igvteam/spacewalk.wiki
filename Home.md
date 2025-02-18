@@ -19,6 +19,13 @@ The legacy text-based format (.swt) is no longer supported. A migration tool - [
 for transition to the .sw format. Documentation of the legacy file format is [here](Legacy-Spacewalk-Text-Format.md)
 
 
+### Google Colab Notebook - Convert CSV data to Spacewalk File Format
+Included in the [swt2sw](https://github.com/turner/swt2sw) project is a Google Colab Notebook that is a detailed example of how to convert a simple
+CSV file to Spacewalk Binary File format. Click this button to run the notebook
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/turner/swt2sw/blob/main/docs/CSVtoSpacewalk.ipynb)
+
+
+
 ## 2. File Structure and Organization
 The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5](https://www.hdfgroup.org/solutions/hdf5). Key HDF5 concepts used in the .sw format are:
 - **Group**: The HDF5 analog to a directory or folder of a file system.
