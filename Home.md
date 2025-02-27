@@ -1,3 +1,13 @@
+# ⚠️ DEPRECATED - Documentation Has Moved
+
+This Wiki is now deprecated. The documentation has been migrated to our new [GitHub Pages documentation site](https://igvteam.github.io/spacewalk/).
+
+Please visit https://igvteam.github.io/spacewalk/ for the latest documentation.
+
+---
+
+_This Wiki will be disabled soon. All content has been migrated to the new documentation site._
+
 # Spacewalk File Format
 
 ## 1. Overview
